@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f3efe6">
+<title>Location de motos à Agadir</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="f/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="stage">
+  <p id="demo"></p>
+  <header><a href="#stage" data-name></a><nav id="langs" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button><button type="button" data-l="de">DE</button></nav></header>
+  <div class="hi"><h1 data-t="h1"></h1><p id="rating" hidden></p></div>
+  <div id="world" aria-hidden="true"><div id="words"></div><div id="ground"></div><div id="bikes"></div></div>
+  <div class="ui">
+    <p class="say"><output id="deg"></output><span id="use"></span></p>
+    <div class="gauge"><svg id="arc" viewBox="0 0 360 74" aria-hidden="true"></svg><input id="lean" type="range" min="0" max="45" step=".5"></div>
+    <div class="pick"><p><strong id="d-car"></strong><span id="d-price"></span></p><button type="button" class="btn" id="go" data-t="book"></button></div>
+  </div>
+</section>
+
+<main>
+  <section id="prices">
+    <h2 id="fleet-h"></h2>
+    <form id="book">
+      <label><span data-t="from"></span><input id="from" type="date" required></label>
+      <label><span data-t="to"></span><input id="to" type="date" required></label>
+      <label class="wide"><span data-t="pick"></span><select id="place"></select></label>
+    </form>
+    <ul id="list"></ul>
+  </section>
+
+  <section id="trip"><h2 data-t="road"></h2>
+    <div class="reader"><i class="roll"></i><ol id="stops"></ol><i class="roll b"></i></div>
+    <p class="note" data-t="roadSub"></p>
+  </section>
+
+  <section id="deal"><h2 data-t="condH"></h2><dl id="cond"></dl></section>
+
+  <section id="end"><img src="img/piste.webp" alt="" loading="lazy" width="2000" height="1333">
+    <div><h2 data-t="endH"></h2><a id="hello" class="btn" target="_blank" rel="noopener noreferrer" data-t="endB"></a><a id="maps" class="lnk" target="_blank" rel="noopener noreferrer" data-t="maps"></a></div>
+  </section>
+</main>
+<footer><strong data-name></strong><span data-t="foot"></span></footer>
+
+<dialog id="sheet" aria-labelledby="s-h">
+  <button id="x" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2.4"/></svg></button>
+  <h2 id="s-h" data-t="sheetH"></h2>
+  <div class="s-top"><img id="s-img" alt="" src="img/mt.webp"><p><strong id="s-car"></strong><span id="s-sum"></span></p></div>
+  <label class="nm"><span data-t="name"></span><input id="name" autocomplete="name" maxlength="60"></label>
+  <p class="pv" data-t="preview"></p>
+  <div class="chat"><p id="bubble"></p></div>
+  <a id="send" class="btn" target="_blank" rel="noopener noreferrer" data-t="send"></a>
+</dialog>
+<script src="config.js"></script><script src="texts.js"></script><script src="app.js"></script>
+</body>
+</html>

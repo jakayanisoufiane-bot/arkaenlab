@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b0d0b">
+<title>Quad et buggy à Agadir</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="f/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="stage">
+  <div aria-hidden="true"><div id="sky"></div><div id="sun"></div><div id="hour"></div><div id="dune"></div><div id="shade"></div><div id="vehs"></div></div>
+  <p id="demo"></p>
+  <header><a class="logo" href="#stage" data-name></a><nav id="langs" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button><button type="button" data-l="de">DE</button></nav></header>
+  <div class="hi"><h1 data-t="h1"></h1><p id="rating" hidden></p></div>
+  <div class="ui">
+    <div class="time"><i id="knob"></i><input id="time" type="range" step=".05"></div>
+    <div id="marks"></div>
+    <div class="pick"><p><strong id="d-car"></strong><span id="d-price"></span></p><button type="button" class="btn" id="go" data-t="book"></button></div>
+  </div>
+</section>
+<main>
+  <section id="tours">
+    <h2 id="fleet-h"></h2>
+    <form id="book">
+      <label><span data-t="from"></span><input id="from" type="date" required></label>
+      <label><span data-t="to"></span><select id="ppl"></select></label>
+      <label class="wide"><span data-t="pick"></span><select id="place"></select></label>
+    </form>
+    <ul id="list"></ul>
+  </section>
+  <section id="way"><div class="in"><h2 data-t="road"></h2>
+    <div id="steps"><svg id="track" preserveAspectRatio="none" aria-hidden="true"></svg><ol id="stops"></ol></div>
+    <p class="note" data-t="roadSub"></p></div>
+  </section>
+  <section id="deal"><h2 data-t="condH"></h2><dl id="cond"></dl></section>
+  <section id="end"><img src="img/dusk.webp" alt="" loading="lazy" width="2000" height="1323">
+    <div><h2 data-t="endH"></h2><a id="hello" class="btn" target="_blank" rel="noopener noreferrer" data-t="endB"></a><a id="maps" class="lnk" target="_blank" rel="noopener noreferrer" data-t="maps"></a></div>
+  </section>
+</main>
+<footer><strong class="logo" data-name></strong><span data-t="foot"></span></footer>
+<dialog id="sheet" aria-labelledby="s-h">
+  <button id="x" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2.4"/></svg></button>
+  <h2 id="s-h" data-t="sheetH"></h2>
+  <div class="s-top"><img id="s-img" alt="" src="img/quad.webp"><p><strong id="s-car"></strong><span id="s-sum"></span></p></div>
+  <label class="nm"><span data-t="name"></span><input id="name" autocomplete="name" maxlength="60"></label>
+  <p class="pv" data-t="preview"></p>
+  <div class="chat"><p id="bubble"></p></div>
+  <a id="send" class="btn" target="_blank" rel="noopener noreferrer" data-t="send"></a>
+</dialog>
+<script src="config.js"></script><script src="texts.js"></script><script src="app.js"></script>
+</body>
+</html>

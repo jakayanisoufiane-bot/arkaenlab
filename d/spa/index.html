@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#171b13">
+<title>Hammam et massages à Agadir</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="f/josefin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="stage">
+  <img id="room" src="img/room.webp" alt="" width="2000" height="1333"><canvas id="fog" aria-hidden="true"></canvas>
+  <p id="demo"></p>
+  <header><a class="logo" href="#stage" data-name></a><nav id="langs" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button><button type="button" data-l="de">DE</button></nav></header>
+  <div class="ui">
+    <div><h1 data-t="h1"></h1><p id="rating" hidden></p></div>
+    <div id="hours" role="group"></div>
+    <div class="pick"><p><strong id="d-car"></strong><span id="d-price"></span></p><button type="button" class="btn" id="go" data-t="book"></button></div>
+  </div>
+</section>
+<main>
+  <section id="soins">
+    <h2 id="fleet-h"></h2>
+    <form id="book">
+      <label><span data-t="from"></span><input id="from" type="date" required></label>
+      <label><span data-t="to"></span><select id="ppl"></select></label>
+      <label class="wide"><span data-t="pick"></span><select id="place"></select></label>
+    </form>
+    <ul id="list"></ul>
+  </section>
+  <section id="ritual"><h2 data-t="road"></h2><ol id="stops"></ol><p class="note" data-t="roadSub"></p></section>
+  <section id="deal"><h2 data-t="condH"></h2><dl id="cond"></dl></section>
+  <section id="end"><img src="img/marbre.webp" alt="" loading="lazy" width="1000" height="760">
+    <div><h2 data-t="endH"></h2><a id="hello" class="btn" target="_blank" rel="noopener noreferrer" data-t="endB"></a><a id="maps" class="lnk" target="_blank" rel="noopener noreferrer" data-t="maps"></a></div>
+  </section>
+</main>
+<footer><strong class="logo" data-name></strong><span data-t="foot"></span></footer>
+<dialog id="sheet" aria-labelledby="s-h">
+  <button id="x" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="1.8"/></svg></button>
+  <h2 id="s-h" data-t="sheetH"></h2>
+  <div class="s-top"><img id="s-img" alt="" src="img/hammam.webp"><p><strong id="s-car"></strong><span id="s-sum"></span></p></div>
+  <label class="nm"><span data-t="name"></span><input id="name" autocomplete="name" maxlength="60"></label>
+  <p class="pv" data-t="preview"></p>
+  <div class="chat"><p id="bubble"></p></div>
+  <a id="send" class="btn" target="_blank" rel="noopener noreferrer" data-t="send"></a>
+</dialog>
+<script src="config.js"></script><script src="texts.js"></script><script src="app.js"></script>
+</body>
+</html>

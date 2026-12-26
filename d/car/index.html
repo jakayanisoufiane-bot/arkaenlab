@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1a2b">
+<title>Location de voitures à Agadir</title>
+<meta name="description" content="Voitures, prix total pour vos dates et réservation directe sur WhatsApp.">
+<link rel="preload" href="f/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="stage">
+  <div id="sky"></div><div id="hills"></div>
+  <p id="demo"></p>
+  <header>
+    <a class="logo" href="#stage"><svg viewBox="0 0 28 34" aria-hidden="true"><path d="M1 34V14a13 13 0 0 1 26 0v20z" fill="#fff"/><path d="M1 15v-1a13 13 0 0 1 26 0v1z" fill="#FFC400"/></svg><span data-name></span></a>
+    <div id="langs" role="group" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button><button type="button" data-l="de">DE</button></div>
+  </header>
+  <div class="hi"><h1 data-t="h1"></h1><p id="rating" hidden></p></div>
+  <div id="words" aria-hidden="true"></div>
+  <div id="road"><i></i></div>
+  <div id="cars"></div>
+  <div id="dash">
+    <div class="who">
+      <button type="button" id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3"/></svg></button>
+      <div aria-live="polite"><strong id="d-car"></strong><span id="d-spec"></span></div>
+      <button type="button" id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3"/></svg></button>
+    </div>
+    <form id="book">
+      <label class="wide"><span data-t="pick"></span><select id="place"></select></label>
+      <label><span data-t="from"></span><input id="from" type="date" required></label>
+      <label><span data-t="to"></span><input id="to" type="date" required></label>
+    </form>
+    <div class="pay"><p id="d-price"><b></b><span></span></p><button type="button" class="btn" id="go" data-t="book"></button></div>
+  </div>
+</section>
+
+<main>
+  <section id="fleet"><h2 id="fleet-h"></h2><ul id="lot"></ul></section>
+
+  <section id="trip">
+    <div class="sea"><img src="img/taghazout.webp" alt="Taghazout" loading="lazy" width="2000" height="1157"><h2 data-t="road"></h2></div>
+    <div class="way"><svg id="path" aria-hidden="true"></svg><img id="mini" alt="" src="img/fiat.webp"><ol id="stops"></ol></div>
+  </section>
+
+  <section id="deal">
+    <article class="paper"><header><h2 data-t="condH"></h2><span data-name></span></header><dl id="cond"></dl><p class="sg"><span data-t="sign"></span><i data-name></i></p></article>
+  </section>
+
+  <section id="end"><img src="img/night.webp" alt="" loading="lazy" width="1600" height="2000">
+    <div><h2 data-t="endH"></h2><a id="hello" class="btn" target="_blank" rel="noopener noreferrer" data-t="endB"></a><a id="maps" class="lnk" target="_blank" rel="noopener noreferrer" data-t="maps"></a></div>
+  </section>
+</main>
+<footer><strong data-name></strong><span data-t="foot"></span></footer>
+
+<dialog id="sheet" aria-labelledby="s-h">
+  <button id="x" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2.4"/></svg></button>
+  <h2 id="s-h" data-t="sheetH"></h2>
+  <div class="s-top"><img id="s-img" alt="" src="img/fiat.webp"><p><strong id="s-car"></strong><span id="s-sum"></span></p></div>
+  <label class="nm"><span data-t="name"></span><input id="name" autocomplete="name" maxlength="60"></label>
+  <p class="pv" data-t="preview"></p>
+  <div class="chat"><p id="bubble"></p></div>
+  <a id="send" class="btn" target="_blank" rel="noopener noreferrer" data-t="send"></a>
+</dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#12070a">
+<title>Salle des fêtes à Agadir</title>
+<link rel="preload" href="f/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/salle.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="hall">
+  <div class="room" aria-hidden="true"><img class="off" src="img/salle.webp" alt=""><img class="lit" src="img/salle.webp" alt=""><div id="glow"></div></div>
+  <p id="demo"></p>
+  <header><a href="#hall" data-name></a><nav id="langs" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="ar" lang="ar">عربي</button><button type="button" data-l="en">EN</button></nav></header>
+  <div class="ask"><h1 data-t="h1"></h1><p data-t="lead"></p><p id="rev" hidden></p></div>
+  <div class="count"><output id="big" for="guests"></output><p><b data-t="guestsW"></b><span id="tw"></span></p></div>
+  <div class="slide"><div id="bulbs" aria-hidden="true"></div><input id="guests" type="range" step="10"></div>
+  <a class="btn" href="#carte" data-t="cta"></a>
+</section>
+
+<section id="carte">
+  <form id="f">
+    <h2 data-t="cardH"></h2><p class="sub" data-t="cardS"></p>
+    <fieldset><legend data-t="ev"></legend><div class="chips" id="evs"></div></fieldset>
+    <label class="dt"><span data-t="date"></span><input id="date" type="date" required></label>
+    <fieldset><legend data-t="fo"></legend><div class="chips" id="fos"></div></fieldset>
+    <fieldset><legend data-t="ex"></legend><div class="chips" id="exs"></div></fieldset>
+    <label class="dt"><span data-t="nm"></span><input id="nm" maxlength="60" autocomplete="name"></label>
+  </form>
+  <aside><div class="card"><svg viewBox="0 0 400 600" preserveAspectRatio="none" aria-hidden="true"><path style="stroke:none" d="M0 600V166C0 106 50 100 80 78 112 54 110 26 150 26c22 0 30-26 50-26s28 26 50 26c40 0 38 28 70 52 30 22 80 28 80 88v434z"/><path d="M14 586V170C14 120 60 112 88 92 120 68 118 40 150 40c26 0 34-26 50-26s24 26 50 26c32 0 30 28 62 52 28 20 74 28 74 78v416z"/></svg>
+    <div id="inv" aria-live="polite"><small id="i1"></small><strong id="i2"></strong><span id="i3"></span><b id="i4"></b><span id="i5"></span><span id="i6"></span><i data-name></i></div></div>
+    <a id="send" class="btn" target="_blank" rel="noopener noreferrer" data-t="send"></a>
+    <details><summary data-t="pv"></summary><p id="bubble"></p></details></aside>
+</section>
+
+<section id="ciel"><div id="tente"></div><h2 data-t="tH"></h2></section>
+
+<section id="nuit"><h2 data-t="gH"></h2><div id="gal"></div></section>
+
+<section id="mariee"><picture><source media="(max-width:760px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="" loading="lazy" width="2000" height="1333"></picture></section>
+
+<section id="qs"><h2 data-t="kH"></h2><dl id="qa"></dl></section>
+
+<section id="end"><img src="img/jardin.webp" alt="" loading="lazy" width="1000" height="950"><div><h2 data-t="eH"></h2><a id="hello" class="btn" target="_blank" rel="noopener noreferrer" data-t="eB"></a><a id="maps" class="lnk" target="_blank" rel="noopener noreferrer" data-t="map"></a></div></section>
+<footer><strong data-name></strong><span data-t="foot"></span></footer>
+<script src="config.js"></script><script src="texts.js"></script><script src="app.js"></script>
+</body>
+</html>

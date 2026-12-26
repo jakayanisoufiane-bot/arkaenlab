@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /d/
+Sitemap: https://www.arkanelab.com/sitemap.xml
