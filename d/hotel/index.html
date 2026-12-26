@@ -1,30 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Dar Lmoja, maison d'hôtes</title>
-<style>
-@font-face{font-family:S;src:url(f/sch.woff2);font-weight:400 900}
-*{box-sizing:border-box;margin:0}html,body{height:100%}
-body{font:500 17px/1.45 S,system-ui,sans-serif;color:#3b1d12;background:#d98f6c;overflow:hidden;transition:background .9s}
-body[data-r="1"]{background:#c9a06a}body[data-r="2"]{background:#a9674d}
-.demo{position:absolute;top:0;left:0;right:0;text-align:center;font-size:13px;padding:6px 12px;background:#3b1d12;color:#ffe9d6;z-index:5}
-main{height:100%;padding:52px 5vw 26px;display:grid;grid-template-columns:1fr min(40vw,62vh) 1fr;gap:4vw;align-items:center}
-.a{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between}
-b.n{font-size:22px;font-weight:700}h1{font-size:clamp(34px,4.6vw,72px);line-height:1;font-weight:600;letter-spacing:-.035em;text-wrap:balance}
-/* la fenêtre : un arc dans un mur de terre */
-.win{position:relative;height:min(78vh,720px);border-radius:50vw 50vw 0 0;background:#3b1d12;box-shadow:inset 0 0 0 0 #000,0 0 0 14px #f0c3a3,0 0 0 16px #a65c3a,0 26px 0 0 #f0c3a3,0 44px 40px #5a251580;overflow:hidden;perspective:1400px;touch-action:pan-y}
-.win img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .2s .35s}.win img.on{opacity:1}
-.win i{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(#1f6d74 0 13px,#134a50 13px 17px,#2b8087 17px 19px);border:9px solid #1a5f66;transition:transform .85s cubic-bezier(.6,0,.2,1)}
-.win i:nth-of-type(1){left:0;transform-origin:left;transform:rotateY(-104deg)}.win i:nth-of-type(2){right:0;transform-origin:right;transform:rotateY(104deg)}
-.win.shut i{transform:none;transition-duration:.38s}
-.r{display:grid;gap:2px}.r button{all:unset;box-sizing:border-box;cursor:pointer;padding:15px 0;border-top:1.5px solid #3b1d1255;font-size:21px;font-weight:600;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.r button span{font-size:15px;font-weight:500}.r button[aria-pressed=true]{border-top:5px solid #3b1d12;padding-top:11px}.r button:focus-visible,.go:focus-visible{outline:3px solid #fff;outline-offset:3px}
-p#t{font-size:18px;min-height:4.4em;max-width:26em}
-.go{display:block;background:#3b1d12;color:#fff3e6;text-decoration:none;font-weight:700;text-align:center;padding:17px;margin-top:16px}
-@media(max-width:760px){main{padding:44px 20px 18px;grid-template-columns:1fr;grid-template-rows:auto 1fr auto;gap:18px}.a{display:contents}.a>*{grid-column:1}b.n,.a span{display:none}.demo{font-size:11.5px;white-space:nowrap}h1{order:-1;font-size:36px}.win{height:100%;min-height:0;width:min(74vw,42vh);margin:14px auto 22px;height:calc(100% - 30px)}.b{order:3}body{overflow:auto}.r button{padding:9px 0;font-size:18px}.r button[aria-pressed=true]{padding-top:5px}p#t{font-size:15.5px;min-height:3em}.go{padding:14px;margin-top:8px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head><body data-r="0">
-<p class="demo">Site de démonstration par Arkane Lab. Maison et tarifs fictifs.</p>
-<main><div class="a"><b class="n">Dar Lmoja</b><h1>Choisissez votre vue. La chambre vient avec.</h1><span></span></div>
-<div class="win" id="w"><img class="on" src="img/ocean.webp" alt="Vue sur la baie et le village"><img src="img/palmeraie.webp" alt="Allée de palmiers et lanternes"><img src="img/terrasse.webp" alt="Terrasse dressée le soir"><i></i><i></i></div>
-<div class="b"><p id="t"></p><div class="r" id="r"></div><a class="go" id="go" target="_blank" rel="noopener" href="#">Demander ces dates</a></div></main>
-<script src="app.js"></script></body></html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Dar Lmoja, riad au bord de l'océan</title><meta name="theme-color" content="#0b2226">
+<link rel="preload" href="f/lcc.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="bg" aria-hidden="true"></div><div id="veil" aria-hidden="true"></div>
+<header class="g"><a href="#top" class="lo">Dar Lmoja</a><nav><a href="#chambres" data-t="nRooms"></a><a href="#maison" data-t="nHouse"></a><a href="#table" data-t="nTable"></a><a href="#venir" data-t="nInfo"></a><button type="button" id="lang"></button><button type="button" class="w" data-book data-t="book"></button></nav></header>
+<main id="main"></main>
+<dialog id="bk" aria-labelledby="bkH"></dialog>
+<dialog id="gal" aria-label="Photo"></dialog>
+<script src="texts.js"></script><script src="app.js"></script></body></html>
