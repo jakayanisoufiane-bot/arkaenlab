@@ -1,10 +1,10 @@
 {
 // Adresse du site des hôtels. Vide : le lien n'est pas affiché.
-const HOTELS='';
+const HOTELS='https://hotels.arkanelab.com/';
 // d : porte sur l'image (centre x, haut, largeur, pied) en ordinateur, m : en téléphone. Fractions de l'image.
 const R=[
- {id:'cour',sky:.2,c:'#2b2fa0',k:'#fff',img:'blue',d:[.475,.424,.115,.742],m:[.44,.535,.12,.71],km:'#0a1244'},
- {id:'hotel',c:'#cfc4b6',k:'#0a1244',b:'#0a1244',d:[.32,.50,.08,.76],m:[.86,.50,.12,.72],n:'Dar Lmoja'},
+ {id:'cour',sky:.2,c:'#2b2fa0',k:'#fff',img:'blue2',d:[.475,.424,.115,.742],m:[.44,.535,.12,.71],km:'#0a1244'},
+ {id:'hotel',img:'hotel2',c:'#cfc4b6',k:'#0a1244',b:'#0a1244',d:[.32,.50,.08,.76],m:[.86,.50,.12,.72],n:'Dar Lmoja'},
  {id:'car',c:'#d98a1c',k:'#2a1002',d:[.735,.40,.09,.74],m:[.12,.50,.12,.72],n:'Nationale 1'},
  {id:'fete',sky:.085,c:'#8a1c30',k:'#fff',km:'#0a1244',d:[.67,.30,.09,.76],m:[.11,.468,.18,.72],n:'Dar Lwarda'},
  {id:'spa',sky:.09,c:'#3c4a2d',k:'#f3f2e2',km:'#0a1244',d:[.34,.45,.08,.78],m:[.86,.48,.14,.72],n:'Dar Bokhar'},
